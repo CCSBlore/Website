@@ -13,7 +13,8 @@
   --sec-bg: #00000005;
   --sans: "Neue Haas Grotesk Display Pro", "Inter Tight", "Helvetica Neue", Arial, sans-serif;
   --serif: "PP Eiko Italic", "Instrument Serif", Georgia, serif;
-  --vh: 100svh;
+  --vh: 100vh;
+  --vh-dynamic: 100dvh;
   --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
 }
 
@@ -113,7 +114,7 @@ a[data-brackets]:hover .bm:last-child { transform: translateX(4px); }
 .paused .blob { animation-play-state: paused; }
 
 /* ============ INTRO LOADER ============ */
-.loader { position: fixed; inset: 0; z-index: 999; height: var(--vh); overflow: hidden; display: none; }
+.loader { position: fixed; inset: 0; z-index: 999; height: var(--vh-dynamic, var(--vh)); overflow: hidden; display: none; }
 html.intro-pending .loader, html.intro-running .loader { display: block; }
 .loader__list {
   position: absolute; top: 0; width: min(36vw, 520px); padding: 5px 10px;
@@ -140,7 +141,7 @@ html.intro-pending .loader, html.intro-running .loader { display: block; }
   color: #fff; font-size: 12px; text-transform: uppercase; opacity: 0; pointer-events: none;
 }
 .loader__proceed.show { opacity: 1; pointer-events: auto; transition: opacity 0.5s; }
-.loader__cut { position: fixed; inset: 0; z-index: 7; width: 100vw; height: var(--vh); opacity: 0; pointer-events: none; }
+.loader__cut { position: fixed; inset: 0; z-index: 7; width: 100vw; height: var(--vh-dynamic, var(--vh)); opacity: 0; pointer-events: none; }
 
 /* ============ CURSOR ============ */
 #cursor { position: fixed; left: 0; top: 0; width: 28px; height: 28px; pointer-events: none; z-index: 1000; mix-blend-mode: difference; opacity: 0; transition: opacity 240ms var(--ease-out); }
@@ -216,8 +217,8 @@ html.intro-pending .loader, html.intro-running .loader { display: block; }
 .square { width: 6px; height: 6px; background: #fff; display: inline-block; }
 
 /* ============ STAGE (pinned sections) ============ */
-.stage { position: relative; display: grid; height: var(--vh); overflow: hidden; }
-.stage > section, .stage > footer { grid-area: 1 / 1; width: 100%; height: var(--vh); overflow: hidden; position: relative; }
+.stage { position: relative; display: grid; height: var(--vh-dynamic, var(--vh)); overflow: hidden; }
+.stage > section, .stage > footer { grid-area: 1 / 1; width: 100%; height: var(--vh-dynamic, var(--vh)); overflow: hidden; position: relative; }
 
 /* ============ HERO ============ */
 .hero { background: #111; z-index: 1; }

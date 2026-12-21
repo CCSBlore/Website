@@ -164,6 +164,14 @@
   }
 
   if (!hasGsap || !window.ScrollTrigger) { html.classList.remove('intro-pending'); fallbackLayout(); return; }
+
+  // Fallback timeout: if GSAP takes too long, show basic layout
+  setTimeout(() => {
+    if (html.classList.contains('intro-pending')) {
+      html.classList.remove('intro-pending');
+      fallbackLayout();
+    }
+  }, 5000);
   gsap.registerPlugin(ScrollTrigger, CustomEase);
   const easeFill = CustomEase.create('fill', '0.85, 0, 0.15, 1');
   const easeReveal = CustomEase.create('reveal', '0.19, 1, 0.22, 1');
@@ -303,7 +311,8 @@
      ====================================================== */
   const loader = $('.loader');
   let seen = false;
-  seen = location.hash in HASHES; // the tip screen plays on every visit, except when opening a section link
+  const isMobile = /Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/i.test(navigator.userAgent) || innerWidth < 768;
+  seen = location.hash in HASHES || isMobile; // skip intro on mobile or when opening a section link
   if (seen || reduce) { html.classList.remove('intro-pending'); loader.remove(); return; }
 
   html.classList.remove('intro-pending');
@@ -465,6 +474,14 @@
   function fallbackLayout() {
     // no GSAP: stack the sections normally
     const s = document.querySelector('.stage');
-    s.style.display = 'block'; s.style.height = 'auto';
+    if (s) {
+      s.style.display = 'block'; s.style.height = 'auto';
+      // Ensure sections are visible
+      $$('.stage > section, .stage > footer').forEach(el => {
+        el.style.position = 'relative';
+        el.style.height = 'auto';
+        el.style.minHeight = '100vh';
+      });
+    }
   }
 })();
