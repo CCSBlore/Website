@@ -12,18 +12,15 @@
 
   /* ---------- content ---------- */
   const WORK = [
-    { n: 'About the society', title: 'Consumer Care Society', desc: 'Est. 1994. A <b>Consumer Advocacy Group (CAG) of TRAI</b>, <b>associated with BIS</b> to promote standards. We protect consumer rights, run awareness programs and help consumers get redressal.', k1: 'Established', v1: '1994', k2: 'Where', v2: 'Banashankari, Bengaluru' },
-    { n: 'Consumer rights', title: 'Protecting consumer rights', desc: 'Guidance for anyone facing unfair trade practices, defective goods, poor service or overcharging, and help taking the complaint to the right forum.', k1: 'Focus', v1: 'Rights & grievances', k2: 'Where', v2: 'Bengaluru' },
-    { n: 'Awareness programs', title: 'Awareness programs', desc: 'Talks, workshops and community sessions in schools, colleges and neighbourhoods, so every citizen knows their rights and how to use them.', k1: 'Focus', v1: 'Education', k2: 'Where', v2: 'Schools, colleges, communities' },
+    { n: 'About us', title: 'Consumer Care Society', desc: 'A <b>voluntary, non-profit</b> consumer society in Bengaluru since 1994. We stand up for consumer <b>rights</b>, educate consumers and help them get redressal.', k1: 'Since', v1: '1994', k2: 'Type', v2: 'Voluntary, non-profit' },
+    { n: 'Consumer education & awareness', title: 'Consumer education & awareness', desc: 'Talks, workshops and community sessions in schools, colleges and neighbourhoods, so every consumer knows their rights and how to use them.', k1: 'Focus', v1: 'Know your rights', k2: 'Where', v2: 'Schools, colleges, communities' },
+    { n: 'Consumer advocacy', title: 'Consumer advocacy', desc: 'A <b>Consumer Advocacy Group (CAG) of TRAI</b> for telecom consumers, and <b>associated with BIS to promote standards and take part in standard formation</b>.', k1: 'With', v1: 'TRAI · BIS', k2: 'Focus', v2: 'Telecom & standards' },
     { n: 'Consumer redressal', title: 'Consumer redressal', desc: 'When a seller or service provider will not fix a problem, we help you seek redressal through the right consumer commission, step by step.', k1: 'Focus', v1: 'Redressal', k2: 'Where', v2: 'Consumer commissions' },
-    { n: 'TRAI advocacy group', title: 'Consumer Advocacy Group of TRAI', desc: 'We are a <b>Consumer Advocacy Group (CAG) of TRAI</b>, the Telecom Regulatory Authority of India, raising the concerns of telecom consumers.', k1: 'With', v1: 'TRAI', k2: 'Focus', v2: 'Telecom consumers' },
-    { n: 'BIS standards', title: 'Standards with BIS', desc: 'We are <b>associated with BIS</b>, the Bureau of Indian Standards, <b>to promote standards and take part in standard formation</b>.', k1: 'Associated with', v1: 'BIS', k2: 'Focus', v2: 'Quality standards' },
-    { n: 'Complaint guidance', title: 'Help with complaints', desc: 'Not sure where to start? Message us on WhatsApp and we will point you to the next step.', k1: 'Focus', v1: 'Guidance', k2: 'Contact', v2: 'WhatsApp 063649 28222' },
   ];
   const TEAM = [
     { n: 'WhatsApp', title: 'Message us on WhatsApp', desc: 'The quickest way to reach the society. Tap again to open a chat.', k1: 'Phone', v1: '063649 28222', k2: 'Hours', v2: 'Reply on WhatsApp', href: 'https://wa.me/916364928222' },
     { n: 'Instagram', title: 'Follow @ccsbng', desc: 'Updates, awareness posts and notices from the society. Tap again to open Instagram.', k1: 'Instagram', v1: '@ccsbng', k2: 'Email', v2: 'ccsbng@gmail.com', href: 'https://instagram.com/ccsbng' },
-    { n: 'Our office', title: 'Banashankari 2nd Stage', desc: '#1939, 9th Main, 27th Cross, Siddanna Layout, Banashankari 2nd Stage, Bengaluru, Karnataka 560070. Tap again for directions.', k1: 'Office', v1: 'Bengaluru 560070', k2: 'Phone', v2: '063649 28222', href: 'https://www.google.com/maps/search/?api=1&query=1939%2C+9th+Main%2C+27th+Cross%2C+Siddanna+Layout%2C+Banashankari+2nd+Stage%2C+Bengaluru%2C+Karnataka+560070' },
+    { n: 'Our office', title: 'BSK 2nd Stage', desc: 'Our office is in Banashankari (BSK) 2nd Stage, Bengaluru. Tap again to open the map.', k1: 'Office', v1: 'BSK 2nd Stage', k2: 'Phone', v2: '063649 28222', href: 'https://www.google.com/maps/search/?api=1&query=Banashankari+2nd+Stage%2C+Bengaluru' },
   ];
   const LEFT = ['Consumer rights', 'Consumer redressal', 'Consumer commissions', 'Know your rights', 'Complaint guidance', 'Awareness programs', 'Overcharging', 'Defective goods', 'Warranty refusals', 'Misleading ads', 'Short weights', 'MRP violations', 'Hidden charges', 'Refund disputes', 'Online shopping', 'Product labelling', 'Food adulteration', 'Bank charges', 'Insurance claims', 'Service quality', 'Fair trade', 'Smart consumer', 'Satisfied consumer', 'Est. 1994'];
   const RIGHT = ['TRAI', 'Consumer Advocacy Group', 'Telecom consultations', 'Mobile tariffs', 'Call drops', 'Telecom billing', 'Broadband speed', 'Spam calls', 'Number portability', 'Data packs', 'DTH channels', 'Roaming charges', 'BIS', 'Standard formation', 'Indian Standards', 'ISI mark', 'Hallmarking', 'Product safety', 'Quality marks', 'Appliance safety'];
@@ -109,17 +106,15 @@
 
   /* ---------- instagram screen ---------- */
   // Newest first. To add a post, paste its code (the part after /p/ in the link) at the top.
-  const POSTS = ['DgPMWJxI4p4', 'DgPLhgWoRPV', 'DdiYeZFIiqo', 'CEZA7DPhvhr', 'CEY-KwdBpme', 'CEY8EVdBFiL',
-    'CEYQAe5JJAj', 'CEYP86wJnMR', 'ByZvG4GBBX1', 'ByXlCqohK6B', 'BsfI59oBWqE', 'BsfIlGRBjB9'];
+  // Photos only (reels are left out). To add one, paste its code (the part after /p/ in the link)
+  // and its shape: 1 = square, 0.8 = portrait, 1.91 = wide.
+  const PHOTOS = [['DgPMWJxI4p4', 1.778], ['DgPLhgWoRPV', 1], ['DdiYeZFIiqo', 1], ['CEYQAe5JJAj', 0.8], ['CEYP86wJnMR', 0.83],
+    ['ByZvG4GBBX1', 1], ['ByXlCqohK6B', 0.8], ['BsfI59oBWqE', 1.91], ['BsfIlGRBjB9', 1.91]];
   const track = $('.insta__track');
-  track.innerHTML = POSTS.map((code, i) => {
+  track.innerHTML = PHOTOS.map(([code, ar], i) => {
     const url = `https://www.instagram.com/p/${code}/`;
-    return `<div class="insta__item"><blockquote class="instagram-media" data-instgrm-permalink="${url}?utm_source=ig_embed" data-instgrm-version="14"><a class="ig-card" href="${url}" target="_blank" rel="noopener"><b>[${String(i + 1).padStart(2, '0')}]</b><span>View post on Instagram ↗</span></a></blockquote></div>`;
+    return `<a class="insta__item" style="aspect-ratio:${ar}" href="${url}" target="_blank" rel="noopener" data-cursor="Open"><span class="ig-card"><b>[${String(i + 1).padStart(2, '0')}]</b><span>View on Instagram</span></span><iframe src="${url}embed/" title="Instagram photo ${i + 1}" loading="lazy" scrolling="no" tabindex="-1"></iframe></a>`;
   }).join('');
-  const igs = document.createElement('script');
-  igs.async = true; igs.src = 'https://www.instagram.com/embed.js';
-  igs.onload = () => window.instgrm && window.instgrm.Embeds.process();
-  document.body.appendChild(igs);
   const stepTrack = (d) => { const it = $('.insta__item', track); track.scrollBy({ left: d * ((it ? it.offsetWidth : 300) + 10), behavior: 'smooth' }); };
   $('.insta__nav .ip').addEventListener('click', () => stepTrack(-1));
   $('.insta__nav .in').addEventListener('click', () => stepTrack(1));
@@ -182,7 +177,7 @@
   const links = $('.about__links'), linksFill = $('.about__fill'), aboutEnd = $('.about__end');
   const aboutWipe = prepWipe($('.about__heading'));
   const teamWipe = prepWipe($('.team__heading'));
-  const teamBottom = [$('.team__count'), $('.team__grid'), $('.team__since')];
+  const teamBottom = [$('.team__grid'), $('.team__since')];
   const teamFades = $$('.team .fade');
   const vw = () => innerWidth;
 
@@ -209,11 +204,9 @@
 
   const footMap = $('.footer__map-inner');
   const footLines = $$('.footer__heading .fl > span');
-  const sayHi = $('.say-hi');
   const footMeta = $$('.footer .fr, .footer__nav a, .footer__links > *');
   gsap.set(footMap, { scale: 2, yPercent: -68 });
   gsap.set(footLines, { yPercent: 105, autoAlpha: 0 });
-  gsap.set(sayHi, { clipPath: 'inset(0 100% 0 0)' });
   gsap.set(footMeta, { x: 24, autoAlpha: 0 });
 
   const wipeIn = (items, dFill, dRev, stagger) => {
@@ -265,7 +258,6 @@
     .to('.logo', { autoAlpha: 0, duration: 0.15, ease: 'power2.out' }, 'footerIn+=0.7')
     .to(footMap, { scale: 1, yPercent: 0, duration: 2.6, ease: 'power1.inOut' }, 'footerIn+=0.2')
     .to(footLines, { yPercent: 0, autoAlpha: 1, duration: 1, stagger: 0.18, ease: 'power1.inOut' }, 'footerIn+=1.2')
-    .to(sayHi, { clipPath: 'inset(0 0% 0 0)', duration: 1, ease: 'power1.inOut' }, 'footerIn+=1.6')
     .to(footMeta, { x: 0, autoAlpha: 1, duration: 0.8, stagger: 0.06, ease: 'power1.inOut' }, 'footerIn+=1.6')
     .addLabel('contact');
 
@@ -311,7 +303,7 @@
      ====================================================== */
   const loader = $('.loader');
   let seen = false;
-  try { seen = sessionStorage.getItem('ccs-intro-seen') === '1'; } catch (e) {}
+  seen = location.hash in HASHES; // the tip screen plays on every visit, except when opening a section link
   if (seen || reduce) { html.classList.remove('intro-pending'); loader.remove(); return; }
 
   html.classList.remove('intro-pending');
@@ -324,6 +316,15 @@
   leftEl.innerHTML = LEFT.map((t, i) => `<div class="li"><b>${fmt(LEFT.length - i)}</b><span>${t}</span></div>`).join('');
   rightEl.innerHTML = RIGHT.map((t, i) => `<div class="li"><span>${t}</span><b>${fmt(RIGHT.length - i)}</b></div>`).join('');
   const heading = $('.loader__heading');
+  // A different consumer-rights or scam-safety tip on every visit.
+  const TIPS = [["Never share your OTP", "with anyone, not even", "someone who says", "they're from your bank."], ["Banks never ask", "for your PIN, CVV", "or password by call,", "SMS or email."], ["There is no such", "thing as a", "“digital arrest”.", "Hang up and call 1930."], ["You scan a QR code", "to pay money,", "never to receive it."], ["Won a prize you", "never entered for?", "If you must pay to", "claim it, it's a scam."], ["Don't tap links in", "unknown messages about", "refunds, KYC updates", "or unpaid bills."], ["Always ask for a bill.", "It's your proof,", "and your right", "as a consumer."], ["No one may sell", "above the MRP", "printed on the pack."], ["Look for the ISI mark", "or BIS hallmark", "before you buy", "appliances or gold."], ["Tired of spam calls?", "Register for DND", "by calling or", "texting 1909."], ["Faulty product or", "poor service? You have", "the right to redressal.", "Call 1915 for help."], ["You have the right", "to be informed,", "to choose, and", "to be heard."]];
+  let tipIdx = Math.floor(Math.random() * TIPS.length);
+  try {
+    const lastTip = +localStorage.getItem('ccs-last-tip');
+    if (tipIdx === lastTip) tipIdx = (tipIdx + 1) % TIPS.length;
+    localStorage.setItem('ccs-last-tip', tipIdx);
+  } catch (e) {}
+  heading.innerHTML = TIPS[tipIdx].map((l) => `<span class="wl">${l}</span>`).join('');
   const introWipe = prepWipe(heading);
   const proceed = $('.loader__proceed');
   const canvas = $('.loader__cut');
